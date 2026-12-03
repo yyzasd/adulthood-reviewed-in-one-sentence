@@ -5,17 +5,19 @@ Writes one single-sentence product review of being an adult to
 /output/entry.txt, as the bounty requires. Standard library only:
 no network, no clock, no randomness.
 
-The review: I ordered freedom, and adulthood delivered a mortgage, a
-pile of laundry, and meetings that could have been an email -- the
-classic one-star "ordered X, got Y" frame, with three instantly
-recognisable adult chores packed into one buyer's complaint.
+The review: a defective-product complaint -- my back files a formal
+grievance every time I sneeze, and the only customer support on offer
+is me Googling "is this normal" at 2am. The joke lands on two
+universally recognised adult truths (a body that breaks from nothing,
+and midnight symptom-searching) inside a store-review frame, with the
+punchline twist that the buyer IS the support desk.
 """
 
 import os
 
 ENTRY = (
-    "One star: I ordered freedom and got a mortgage, a pile of laundry, "
-    "and meetings that could have been an email."
+    "One star: my back files a formal complaint every time I sneeze, "
+    "and support is me Googling 'is this normal' at 2am."
 )
 
 
