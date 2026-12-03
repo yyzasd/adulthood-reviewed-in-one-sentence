@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/yyzasd/adulthood-reviewed-in-one-sentence/rank.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 [![reward](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/yyzasd/adulthood-reviewed-in-one-sentence/reward.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 
-**One star: I ordered freedom and got a mortgage, a pile of laundry, and meetings that could have been an email.** — a single-sentence product review of being an adult: witty, painfully honest, and true for almost everyone. The program in this repository writes that review to `/output/entry.txt`, as the bounty requires.
+**One star: I spent my whole paycheck on groceries, put them away, and now there's nothing to eat.** — a single-sentence product review of being an adult: witty, painfully honest, and true for almost everyone. The program in this repository writes that review to `/output/entry.txt`, as the bounty requires.
 
 ## Run it
 
