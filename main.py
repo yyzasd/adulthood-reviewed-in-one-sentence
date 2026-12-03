@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Adulthood, Reviewed in One Sentence -- make.fun entry (v3).
+"""Adulthood, Reviewed in One Sentence -- make.fun entry (v4).
 
 The program prints nothing and takes no input: it writes a single
-one-sentence store review of adult life to /output/entry.txt (and,
-for local runs, to output/entry.txt next to this file).
+one-sentence store review of adult life to entry.txt inside
+$MAKEFUN_OUTPUT_DIR (default /output), mode 0644.
 
 The joke this time is the weekly grocery shop. Every adult knows the
 ritual: a whole paycheck disappears into bags of food, the bags get
@@ -12,8 +12,13 @@ into it, and conclude there is nothing to eat. The twist is that the
 "nothing to eat" is not a shortage; it is the punchline of having
 just bought everything. Short, specific, and in the voice of a buyer
 who would not recommend the product.
+
+Deliberately writes to exactly one place: the output directory given
+by the environment. It never writes under the program's own directory
+(the grader mounts that read-only), so it exits 0 in the sandbox.
 """
 
+import os
 from pathlib import Path
 
 REVIEW = (
@@ -39,16 +44,13 @@ def check(review):
         raise ValueError("entry must be exactly one sentence ending in a period")
 
 
-def write_to(path):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(REVIEW, encoding="utf-8")
-    path.chmod(0o644)
-
-
 def main():
     check(REVIEW)
-    write_to(Path("/output/entry.txt"))
-    write_to(Path(__file__).resolve().parent / "output" / "entry.txt")
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    target = out_dir / "entry.txt"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(REVIEW, encoding="utf-8")
+    target.chmod(0o644)
 
 
 if __name__ == "__main__":
